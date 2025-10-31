@@ -1,34 +1,49 @@
 # white
 
-A Go project.
+4K解像度の真っ白い画像を生成するGoプログラムです。
 
-## Getting Started
+## 概要
 
-### Prerequisites
+このプログラムは4K解像度 (3840x2160) の真っ白いPNG画像を生成します。
 
-- Go 1.19 or later
+## 機能
 
-### Installation
+- 4K解像度 (3840x2160ピクセル) の白画像を生成
+- PNG形式で出力
+- ファイル名: `white.png`
+
+## 必要条件
+
+- Go 1.24 or later
+
+## インストール
 
 ```bash
-git clone white
+git clone https://github.com/HMasataka/white.git
 cd white
 go mod tidy
 ```
 
-### Usage
+## 使用方法
+
+### プログラムの実行
 
 ```bash
 go run main.go
 ```
 
-### Build
+実行すると、カレントディレクトリに `white.png` ファイルが作成されます。
+
+### ビルドして実行
 
 ```bash
 go build -o white
 ./white
 ```
 
-## License
+## 出力
 
-This project is licensed under the MIT License.
+- **ファイル名**: `white.png`
+- **解像度**: 3840 x 2160 (4K)
+- **色**: 白 (RGB: 255, 255, 255)
+- **フォーマット**: PNG
